@@ -1,0 +1,1 @@
+bytecode = [('LOAD_CONST', 4), ('STORE', 'x'), ('LOAD_CONST', 6), ('STORE', 'y'), ('LOAD_VAR', 'x'), ('LOAD_VAR', 'y'), ('DIV',), ('PRINT',)]

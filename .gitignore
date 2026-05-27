@@ -1,0 +1,15 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Compiler/parser generated tables (optional, but PLY creates them dynamically)
+parser.out
+parsetab.py
+
+# Compiled executables & builds
+GUI/
+dist/
+build/
+*.spec

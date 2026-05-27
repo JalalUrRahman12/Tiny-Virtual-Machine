@@ -1,0 +1,10 @@
+print("Hello Jalal")
+x = 5
+y = x
+print(x * y)
+
+if (x > y)
+    print("x is greater")
+elif (x < y)
+    print("Y is greater")
+
